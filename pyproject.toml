@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "searchharnes"
+version = "0.1.0"
+description = "Subscription-Free Web Search, Firecrawl-Killer Markdown Scraper & GroundAnchor Audit Engine for AI Agents."
+readme = "README.md"
+authors = [
+    { name = "SearchHarnes Core Team", email = "core@edgemind.dev" }
+]
+license = { text = "MIT" }
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+    "Topic :: Text Processing :: Markup :: Markdown",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+keywords = [
+    "web-search",
+    "scraper",
+    "firecrawl",
+    "tavily",
+    "ai-agents",
+    "groundanchor",
+    "rag",
+    "markdown",
+    "crawler",
+    "zero-dependency",
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+searchharnes = "searchharnes.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/VikasPatel22/searchharnes"
+Repository = "https://github.com/VikasPatel22/searchharnes"
+"Bug Tracker" = "https://github.com/VikasPatel22/searchharnes/issues"
